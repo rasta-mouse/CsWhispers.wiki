@@ -1,0 +1,12 @@
+NtAllocateVirtualMemory
+NtClose
+NtCreateSection
+NtFreeVirtualMemory
+NtMapViewOfSection
+NtOpenFile
+NtOpenProcess
+NtProtectVirtualMemory
+NtQueryVirtualMemory
+NtReadVirtualMemory
+NtUnmapViewOfSection
+NtWriteVirtualMemory
