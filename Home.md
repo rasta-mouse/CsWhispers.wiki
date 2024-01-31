@@ -1,1 +1,17 @@
-Welcome to the CsWhispers wiki!
+Supported APIs:
+
+```
+NtAllocateVirtualMemory
+NtClose
+NtCreateSection
+NtCreateThreadEx
+NtFreeVirtualMemory
+NtMapViewOfSection
+NtOpenFile
+NtOpenProcess
+NtProtectVirtualMemory
+NtQueryVirtualMemory
+NtReadVirtualMemory
+NtUnmapViewOfSection
+NtWriteVirtualMemory
+```
